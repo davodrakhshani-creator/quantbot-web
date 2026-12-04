@@ -9,9 +9,9 @@
     "testa": "order-book/tape confirmation and expected-value veto",
     "note": "Publicly described principles translated to BTC microstructure; not proprietary/private code or an exact secret strategy."
   },
-  "runs": 38,
-  "observations": 4487,
-  "signals": 16,
+  "runs": 39,
+  "observations": 4617,
+  "signals": 22,
   "paper_trades": [
     {
       "side": -1,
@@ -222,17 +222,101 @@
       "net_bps_maker_maker_diagnostic": -4.297584683672802,
       "pnl_usd_100_primary": -0.07297584683672802,
       "reason": "time_stop"
+    },
+    {
+      "side": -1,
+      "setup": "HANSAN_BREAK_ACCEL",
+      "entry_px": 46453.8,
+      "entry_ts": "2026-12-04T22:46:39.944050+00:00",
+      "signal_mid": 46452.45,
+      "entry_imb": -0.6909918609463374,
+      "entry_microedge_bps": -0.289691265143883,
+      "entry_flow5": -0.5815783424662523,
+      "entry_flow15": -0.5815783424662523,
+      "regime15": -1,
+      "mfe_bps": 0.0,
+      "mae_bps": -17.974848128679,
+      "exit_ts": "2026-12-04T22:46:41.288817+00:00",
+      "exit_px": 46537.3,
+      "gross_bps": -17.974848128679,
+      "net_bps_primary": -24.974848128679,
+      "net_bps_maker_maker_diagnostic": -21.974848128679,
+      "pnl_usd_100_primary": -0.24974848128679,
+      "reason": "stop"
+    },
+    {
+      "side": -1,
+      "setup": "HANSAN_BREAK_ACCEL",
+      "entry_px": 45704.4,
+      "entry_ts": "2026-12-04T22:47:37.191977+00:00",
+      "signal_mid": 45704.350000000006,
+      "entry_imb": -0.18216663304417988,
+      "entry_microedge_bps": 0.009481227352513609,
+      "entry_flow5": -0.42448945915975533,
+      "entry_flow15": -0.42448945915975533,
+      "regime15": -1,
+      "mfe_bps": 0.0,
+      "mae_bps": -64.56708763270092,
+      "exit_ts": "2026-12-04T22:47:38.537799+00:00",
+      "exit_px": 45999.5,
+      "gross_bps": -64.56708763270092,
+      "net_bps_primary": -71.56708763270092,
+      "net_bps_maker_maker_diagnostic": -68.56708763270092,
+      "pnl_usd_100_primary": -0.7156708763270091,
+      "reason": "stop"
+    },
+    {
+      "side": -1,
+      "setup": "HANSAN_BREAK_ACCEL",
+      "entry_px": 45897.0,
+      "entry_ts": "2026-12-04T22:48:07.383562+00:00",
+      "signal_mid": 45896.95,
+      "entry_imb": -0.8951572641038442,
+      "entry_microedge_bps": -0.010251047254345022,
+      "entry_flow5": -0.6886122256777992,
+      "entry_flow15": -0.6886122256777992,
+      "regime15": -1,
+      "mfe_bps": 4.466522866418687,
+      "mae_bps": -20.763884349739303,
+      "exit_ts": "2026-12-04T22:48:12.126299+00:00",
+      "exit_px": 45992.3,
+      "gross_bps": -20.763884349739303,
+      "net_bps_primary": -27.763884349739303,
+      "net_bps_maker_maker_diagnostic": -24.763884349739303,
+      "pnl_usd_100_primary": -0.27763884349739304,
+      "reason": "stop"
+    },
+    {
+      "side": -1,
+      "setup": "HANSAN_BREAK_ACCEL",
+      "entry_px": 45056.1,
+      "entry_ts": "2026-12-04T22:48:51.344499+00:00",
+      "signal_mid": 45053.5,
+      "entry_imb": 0.17968323320589838,
+      "entry_microedge_bps": -0.5053289839465727,
+      "entry_flow5": -0.5368765570220135,
+      "entry_flow15": -0.5368765570220135,
+      "regime15": -1,
+      "mfe_bps": 0.0,
+      "mae_bps": -23.037946027286704,
+      "exit_ts": "2026-12-04T22:48:52.775505+00:00",
+      "exit_px": 45159.9,
+      "gross_bps": -23.037946027286704,
+      "net_bps_primary": -30.037946027286704,
+      "net_bps_maker_maker_diagnostic": -27.037946027286704,
+      "pnl_usd_100_primary": -0.30037946027286705,
+      "reason": "stop"
     }
   ],
   "open_paper": null,
   "created_at": "2026-09-10T05:09:40.739133+00:00",
   "summary": {
     "ALL": {
-      "closed": 10,
-      "avg_net_bps": -6.701546799432128,
+      "closed": 14,
+      "avg_net_bps": -15.811373866623372,
       "win_pct": 0.0,
       "pf": 0.0,
-      "net_usd_100": -0.6701546799432128
+      "net_usd_100": -2.213592341327272
     },
     "JUN": {
       "closed": 3,
@@ -242,15 +326,15 @@
       "net_usd_100": -0.19976904414492716
     },
     "HANSAN": {
-      "closed": 7,
-      "avg_net_bps": -6.719794797118366,
+      "closed": 11,
+      "avg_net_bps": -18.3074845198395,
       "win_pct": 0.0,
       "pf": 0.0,
-      "net_usd_100": -0.47038563579828563
+      "net_usd_100": -2.013823297182345
     },
     "primary_roundtrip_fee_bps": 7.0,
     "maker_maker_diagnostic_roundtrip_bps": 4.0,
     "notional_usd": 100.0
   },
-  "updated_at": "2026-10-07T22:13:11.427630+00:00"
+  "updated_at": "2026-12-04T22:49:08.103026+00:00"
 }
