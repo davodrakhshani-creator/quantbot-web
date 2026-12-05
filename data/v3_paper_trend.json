@@ -1,11 +1,11 @@
 {
   "version": "quantbot-v3-forward-paper-trend",
-  "updated": "2026-12-04T01:16:35.221601+00:00",
+  "updated": "2026-12-05T08:08:19.606031+00:00",
   "paper_start": "2026-09-08 00:00:00+00:00",
   "rule_frozen": "E_blend_top3_btc200_gate",
   "execution_rule": "signal at completed UTC close t; target position applies to next daily bar",
   "live_orders": false,
-  "data_end": "2026-12-03 00:00:00+00:00",
+  "data_end": "2026-12-04 00:00:00+00:00",
   "universe_frozen": [
     "BTCUSDT",
     "ETHUSDT",
@@ -30,41 +30,41 @@
   ],
   "asset_errors": {},
   "current_signal": {
-    "signal_date": "2026-12-03 00:00:00+00:00",
+    "signal_date": "2026-12-04 00:00:00+00:00",
     "effective_next_bar": true,
     "weights": {},
     "gross_exposure": 0.0,
-    "btc_close": 52853.16,
-    "btc_sma200": 71245.27865000001,
+    "btc_close": 45500.0,
+    "btc_sma200": 71087.7693,
     "btc_market_gate": false
   },
   "forward_metrics_13bps": {
-    "n_days": 87,
+    "n_days": 88,
     "net_pct": -1.901788543306182,
-    "ann_pct": -7.74477920701716,
-    "sharpe": -0.7481429594201071,
+    "ann_pct": -7.660231235326065,
+    "sharpe": -0.7439225940672205,
     "max_dd_pct": 7.136058195277595,
     "pf": 0.8903351850947578,
-    "avg_daily_bps": -2.0687559285928594,
-    "positive_day_pct": 41.37931034482759,
+    "avg_daily_bps": -2.045247338495213,
+    "positive_day_pct": 40.909090909090914,
     "turnover_units": 0.655165039957277,
     "cost_pct": 0.08517145519444601
   },
   "forward_metrics_40bps": {
-    "n_days": 87,
+    "n_days": 88,
     "net_pct": -2.075370854360825,
-    "ann_pct": -8.428182806718965,
-    "sharpe": -0.8210963883853538,
+    "ann_pct": -8.336516612747612,
+    "sharpe": -0.8164630129802605,
     "max_dd_pct": 7.198730602927661,
     "pf": 0.880600684504568,
-    "avg_daily_bps": -2.2720830099589113,
-    "positive_day_pct": 41.37931034482759,
+    "avg_daily_bps": -2.246263884845742,
+    "positive_day_pct": 40.909090909090914,
     "turnover_units": 0.655165039957277,
     "cost_pct": 0.2620660159829108
   },
   "forward_exposure": {
     "active_days": 70,
-    "active_day_pct": 80.45977011494253
+    "active_day_pct": 79.54545454545455
   },
   "promotion_gate_pre_registered": {
     "registered_before_first_forward_completed_bar": true,
