@@ -1,8 +1,8 @@
 {
   "version": "1.3-bg",
   "candidate": {
-    "direction": "NONE",
-    "count": 0
+    "direction": "LONG",
+    "count": 1
   },
   "open_observation": null,
   "closed_results": [
@@ -472,27 +472,6 @@
     }
   ],
   "snapshots": [
-    {
-      "at": "2026-10-07T16:26:06.671425Z",
-      "btc_price": 83488.6,
-      "eth_price": 2569.36,
-      "numerai_rank": 0.8583333333333333,
-      "numerai_date": "2026-10-06",
-      "numerai_bias": "BULLISH",
-      "medium_score": 0.03835,
-      "medium_bias": "NEUTRAL",
-      "micro_score": 0.29232,
-      "micro_bias": "BULLISH",
-      "book_imbalance": 0.02459,
-      "aggressor_flow": 0.74213,
-      "microprice_bps": -0.0002,
-      "spread_bps": 0.012,
-      "recent_trades": 191,
-      "decision": "NO TRADE",
-      "agreement": 2,
-      "confidence": 41,
-      "reason": "No clean medium+micro alignment."
-    },
     {
       "at": "2026-10-07T16:43:21.260297Z",
       "btc_price": 83382.3,
@@ -6771,9 +6750,30 @@
       "agreement": 1,
       "confidence": 52,
       "reason": "No clean medium+micro alignment."
+    },
+    {
+      "at": "2026-12-20T07:09:40.759511Z",
+      "btc_price": 46422.0,
+      "eth_price": 1543.28,
+      "numerai_rank": 0.9616666666666667,
+      "numerai_date": "2026-12-17",
+      "numerai_bias": "BULLISH",
+      "medium_score": 0.09117,
+      "medium_bias": "BULLISH",
+      "micro_score": 0.65596,
+      "micro_bias": "BULLISH",
+      "book_imbalance": 0.92297,
+      "aggressor_flow": 0.70327,
+      "microprice_bps": 0.0107,
+      "spread_bps": 0.0215,
+      "recent_trades": 42,
+      "decision": "LONG",
+      "agreement": 3,
+      "confidence": 70,
+      "reason": "Medium and micro bullish; Numerai does not veto."
     }
   ],
-  "last_update": "2026-12-20T01:50:30.805968Z",
+  "last_update": "2026-12-20T07:09:40.759511Z",
   "metrics": {
     "closed": 29,
     "win_rate": 17.24,
@@ -6783,24 +6783,24 @@
   },
   "research_gate": "FAILED_FORWARD_GATE",
   "latest": {
-    "at": "2026-12-20T01:50:30.805968Z",
-    "btc_price": 46923.2,
-    "eth_price": 1562.56,
+    "at": "2026-12-20T07:09:40.759511Z",
+    "btc_price": 46422.0,
+    "eth_price": 1543.28,
     "numerai_rank": 0.9616666666666667,
     "numerai_date": "2026-12-17",
     "numerai_bias": "BULLISH",
-    "medium_score": 0.00451,
-    "medium_bias": "NEUTRAL",
-    "micro_score": -0.46069,
-    "micro_bias": "BEARISH",
-    "book_imbalance": -0.95532,
-    "aggressor_flow": -0.15369,
-    "microprice_bps": -0.0105,
-    "spread_bps": 0.0213,
-    "recent_trades": 55,
-    "decision": "NO TRADE",
-    "agreement": 1,
-    "confidence": 52,
-    "reason": "No clean medium+micro alignment."
+    "medium_score": 0.09117,
+    "medium_bias": "BULLISH",
+    "micro_score": 0.65596,
+    "micro_bias": "BULLISH",
+    "book_imbalance": 0.92297,
+    "aggressor_flow": 0.70327,
+    "microprice_bps": 0.0107,
+    "spread_bps": 0.0215,
+    "recent_trades": 42,
+    "decision": "LONG",
+    "agreement": 3,
+    "confidence": 70,
+    "reason": "Medium and micro bullish; Numerai does not veto."
   }
 }
