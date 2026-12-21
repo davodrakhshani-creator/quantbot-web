@@ -4,8 +4,8 @@
   "venue": "BYBIT_USDT_PERPETUAL",
   "symbol": "BTCUSDT",
   "live_orders": false,
-  "runs": 1356,
-  "observations": 486181,
+  "runs": 1357,
+  "observations": 486540,
   "signals": {
     "jun": 0,
     "hansan": 1
@@ -39,5 +39,5 @@
     "win_pct": 0.0,
     "pf": 0.0
   },
-  "updated_at": "2026-12-20T21:27:21.367324+00:00"
+  "updated_at": "2026-12-21T00:37:35.226228+00:00"
 }
