@@ -4,12 +4,12 @@
   "venue": "BYBIT_USDT_PERPETUAL",
   "symbol": "BTCUSDT",
   "live_orders": false,
-  "runs": 3219,
-  "ws_success_runs": 3219,
-  "observations": 656524,
-  "orderbook_messages": 23293957,
-  "trade_messages": 4791515,
-  "trade_events": 14301091,
+  "runs": 3220,
+  "ws_success_runs": 3220,
+  "observations": 656730,
+  "orderbook_messages": 23302385,
+  "trade_messages": 4793277,
+  "trade_events": 14306925,
   "raw_events": [],
   "maker_candidates": 0,
   "maker_fills": 0,
@@ -221,5 +221,5 @@
       "slippage": 0.5
     }
   },
-  "updated_at": "2026-12-21T23:26:15.918662+00:00"
+  "updated_at": "2026-12-22T04:04:24.167349+00:00"
 }
