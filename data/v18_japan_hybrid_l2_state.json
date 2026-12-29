@@ -3,8 +3,8 @@
   "purpose": "PUBLIC_METHOD_INSPIRED_FORWARD_PAPER_NO_LIVE",
   "symbol": "BTCUSDT",
   "live_orders": false,
-  "runs": 34,
-  "observations": 4687,
+  "runs": 35,
+  "observations": 4840,
   "signals": {
     "jun": 0,
     "hansan": 0
@@ -49,9 +49,9 @@
   "daily": {},
   "last_context": {
     "trend15": -1,
-    "level_hi_5m": 49405.5,
-    "level_lo_5m": 49127.0,
-    "last5_close": 49323.2
+    "level_hi_5m": 47996.1,
+    "level_lo_5m": 47736.6,
+    "last5_close": 47918.0
   },
-  "updated_at": "2026-12-25T15:58:51.592184+00:00"
+  "updated_at": "2026-12-29T20:33:47.868655+00:00"
 }
