@@ -9,8 +9,8 @@
     "testa": "order-book/tape confirmation and expected-value veto",
     "note": "Publicly described principles translated to BTC microstructure; not proprietary/private code or an exact secret strategy."
   },
-  "runs": 39,
-  "observations": 4617,
+  "runs": 40,
+  "observations": 4749,
   "signals": 22,
   "paper_trades": [
     {
@@ -336,5 +336,5 @@
     "maker_maker_diagnostic_roundtrip_bps": 4.0,
     "notional_usd": 100.0
   },
-  "updated_at": "2026-12-04T22:49:08.103026+00:00"
+  "updated_at": "2027-01-02T21:08:48.404821+00:00"
 }
